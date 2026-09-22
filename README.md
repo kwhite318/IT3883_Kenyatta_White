@@ -22,8 +22,8 @@ handled without crashing the program.
 'screenshot1.png' and 'screenshot2.png' are screenshots of the program's output
 
 ## Output
-![Program output](screenshot1.png)
-![Program output](screenshot2.png)
+![Program output](screenshot1.jpg)
+![Program output](screenshot2.jpg)
 
 ## Resources
 1. Module slides
