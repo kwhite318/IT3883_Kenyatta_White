@@ -2,7 +2,8 @@
   # Assignment 2
 
 ## Description
-
+This program will read a file of student records where each line has a name followed by 6 scores.
+The program calculates the student's average and then displays the student's name and average.
 
 
 ## How to Run
