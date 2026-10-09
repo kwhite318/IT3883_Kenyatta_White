@@ -11,8 +11,9 @@
 3. Run: 'python Assignment2.py'
 
 ## Files
-'Assignment2.py' is the program source code
-'A2SS.jpg' is a screenshot of the program's output
+- 'Assignment2.py' is the program source code
+- 'A2SS.jpg' is a screenshot of the program's output
+- Assignment2input.txt is the assigned input for testing the program
 
 ## Output
 
