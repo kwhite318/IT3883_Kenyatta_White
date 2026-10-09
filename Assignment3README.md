@@ -17,7 +17,7 @@ The program validates input to only allow digits and a single decimal point.
 'Assignment3Output.jpg' is a screenshot of the program's output
 
 ## Output
-![Program output](Assignment3Output.jpg)
+
 
 
 ## Resources
