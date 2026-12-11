@@ -18,8 +18,8 @@ It was done in two sprints. Sprint 1 is the first version and Sprint 2 fixes the
 
 ## Output
 
-![program output](FinalExamSprint1Output.jpg)
-![program output](FinalExamSprint2Output.jpg)
+Sprint 1![program output](FinalExamSprint1Output.jpg)
+Sprint 2![program output](FinalExamSprint2Output.jpg)
 
 ## Resources
 
