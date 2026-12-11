@@ -16,6 +16,11 @@ It was done in two sprints. Sprint 1 is the first version and Sprint 2 fixes the
 - 'FinalExamSprint1.pdf' has the Sprint 1 requirements, design (pseudocode), and testing
 - 'FinalExamSprint2.pdf' has the Sprint 2 corrected requirements, corrected design, and testing
 
+## Output
+
+![program output](FinalExamSprint1Output.jpg)
+![program output](FinalExamSprint2Output.jpg)
+
 ## Resources
 
 Sprint 1 and Sprint 2
